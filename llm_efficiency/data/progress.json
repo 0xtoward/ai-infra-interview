@@ -1,0 +1,32 @@
+{
+  "relu": {
+    "status": "solved",
+    "solved_at": "2026-06-02T11:25:12.212891",
+    "best_time": 0.0490335839999716,
+    "attempts": 1
+  },
+  "softmax": {
+    "status": "solved",
+    "solved_at": "2026-06-02T11:25:12.214235",
+    "best_time": 0.001053835000050185,
+    "attempts": 1
+  },
+  "attention": {
+    "status": "solved",
+    "solved_at": "2026-06-02T11:25:12.216954",
+    "best_time": 0.0025646670000014637,
+    "attempts": 1
+  },
+  "mha": {
+    "status": "solved",
+    "solved_at": "2026-06-02T11:25:12.219093",
+    "best_time": 0.00192995900005144,
+    "attempts": 1
+  },
+  "causal_attention": {
+    "status": "solved",
+    "solved_at": "2026-06-02T11:25:12.220277",
+    "best_time": 0.0010675830000081987,
+    "attempts": 1
+  }
+}
